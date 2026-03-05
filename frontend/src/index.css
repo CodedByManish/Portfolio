@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add this to force visibility */
+#root {
+  min-height: 100vh;
+  background-color: #0f172a !important; /* Force slate-900 */
+  color: white !important;
+}
